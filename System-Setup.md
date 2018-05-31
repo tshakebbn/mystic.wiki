@@ -8,6 +8,12 @@ To simplify access to other machines via SSH, private/public keys can be used. T
 ### SSH Config
 To simplify further, an SSH config can be utilized. Create a file named _config_ is _.ssh_ directory with the following contents:
 
+Host *
+
+  ServerAliveInterval 240
+
+  ForwardX11Timeout 8h
+
 Host mystic
 
   HostName mystic.home
